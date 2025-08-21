@@ -26,7 +26,7 @@ def escribir_texto(texto, tiempo_total_por_texto, color, salto_de_linea, tiempo_
     
 # (texto, tiempo_total_por_texto, color, salto_de_linea, tiempo_de_espera_final)
 # el tiempo es en segundos
-letra = [
+letra_rock_that_body = [
     ("I wanna da-", 0.9, AMARILLO, True, None),
     ("I wanna dance in the lights...", 2.5, AMARILLO, True, 0.15),
     ("I wanna ro-", 0.98, AMARILLO, True, 0.25),
@@ -46,5 +46,15 @@ letra = [
     ("body", 0.9, MAGENTA, False, None)
 ]
 
-for texto, tiempo_total_por_texto, color, salto_de_linea, tiempo_de_espera_final in letra:
+letra_perlas_negras = [
+    ("Perlas negras con ", 1, AMARILLO, False, None),
+    ("Red", 0.5, ROJO, False, None),
+    ("Bull", 0.5, BLANCO, True, 0.3),
+    ("Que no falte la actitud", 2.2, AMARILLO, True, 0.3),
+    ("El amorrr pal ataurrr", 2.25, AMARILLO, True, None),
+    ("Sepsi dance", 1, CYAN, True, None),
+    ("Se pega un touuuur", 1.77, AMARILLO, True, 0.15),
+]
+
+for texto, tiempo_total_por_texto, color, salto_de_linea, tiempo_de_espera_final in letra_rock_that_body:
     escribir_texto(texto, tiempo_total_por_texto, color, salto_de_linea, tiempo_de_espera_final)
